@@ -1,0 +1,12 @@
+{
+  "schema": "czone.yt-hzone-approval.v1",
+  "status": "APPROVED",
+  "episode_id": "labX-basic-git",
+  "payload_sha256": "d93ed7be4606f67c003bcf21e526bf97831c8f34422900742d6e47a50c86ee91",
+  "privacy_status": "public",
+  "channel_id": "UCzNUKrEw4FRvpiRl0boMZhA",
+  "channel_title": "Kornpob Bhirombhakdi",
+  "approval_source": "cli_signed_hash",
+  "approved_by": "bkornpob",
+  "approved_at": "2026-12-06T02:45:10+00:00"
+}

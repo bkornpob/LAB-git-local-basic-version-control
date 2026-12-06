@@ -1,0 +1,54 @@
+{
+  "schema": "czone.yt-publish-state.v1",
+  "episode_id": "labX-basic-git",
+  "video_id": "MvH667PR6nY",
+  "youtube_url": "https://www.youtube.com/watch?v=MvH667PR6nY",
+  "embed_url": "https://www.youtube.com/embed/MvH667PR6nY",
+  "privacy_status": "public",
+  "mp4_sha256": "e83a042e0e6fd08d89c280d029f38fae1fea8218e899acd026fc3b2359ea7d39",
+  "meta_sha256": "9d2033247d911c1cd63d1d7224b529fa2cbc7b2125725eb9dcf6a77ca391b763",
+  "payload_sha256": "d93ed7be4606f67c003bcf21e526bf97831c8f34422900742d6e47a50c86ee91",
+  "updated_at": "2026-12-06T03:14:01+00:00",
+  "thumbnail_sha256": "b4b33e4f84ba83af115bd0dbdd20dec886c36ea684558d342a74cb26df64ab25",
+  "thumbnail_updated_at": "2026-12-06T03:14:11+00:00",
+  "caption_id": "AUieDabCDZzfyGlWmPAG9fBBenX9kdyNCtTef6GlqbEsf981OkcuYeZE6CudCfvB6lBCP45UcQ",
+  "captions_sha256": "e9c556cea0613d90d8fbf9443ce89e2c664863299d9bcfca4d0f1043c85aebef",
+  "captions_updated_at": "2026-12-06T03:14:13+00:00",
+  "privacy_verified_at": "2026-12-06T03:14:14+00:00",
+  "privacy_action": "already_at_target",
+  "social_draft_sha256": "f92a05824dca7e9d8079c84399fbede3333f5a8210fe28d5c0bd683ca84b4dc8",
+  "social_drafts_path": "/mnt/c/Users/KBhir/Work/SILVER Lab/labX-basic-git/social-posts.json",
+  "social": {
+    "facebook": {
+      "status": "posted",
+      "transport": "meta_graph_api",
+      "page_id": "1498311920027482",
+      "post_id": "1498311920027482_122111662257557280",
+      "post_url": "https://www.facebook.com/1498311920027482_122111662257557280",
+      "attach_link": "https://www.youtube.com/watch?v=MvH667PR6nY",
+      "draft_sha256": "f92a05824dca7e9d8079c84399fbede3333f5a8210fe28d5c0bd683ca84b4dc8",
+      "posted_at": "2026-12-06T03:16:21+00:00"
+    },
+    "linkedin": {
+      "status": "posted",
+      "transport": "linkedin_ugc_api",
+      "person_urn": "urn:li:person:2m6gxMh7i3",
+      "post_urn": "urn:li:share:7535180307134681088",
+      "post_url": "https://www.linkedin.com/feed/update/urn:li:share:7535180307134681088/",
+      "attach_link": "https://www.youtube.com/watch?v=MvH667PR6nY",
+      "draft_sha256": "f92a05824dca7e9d8079c84399fbede3333f5a8210fe28d5c0bd683ca84b4dc8",
+      "posted_at": "2026-12-06T03:16:22+00:00"
+    },
+    "substack": {
+      "status": "draft",
+      "transport": "substack_session_api",
+      "publication_url": "https://bkornpob.substack.com",
+      "post_id": "228046773",
+      "draft_url": "https://bkornpob.substack.com/publish/post/228046773",
+      "post_url": "https://bkornpob.substack.com/publish/post/228046773",
+      "emailed_subscribers": false,
+      "draft_sha256": "f92a05824dca7e9d8079c84399fbede3333f5a8210fe28d5c0bd683ca84b4dc8",
+      "updated_at": "2026-12-06T03:16:22+00:00"
+    }
+  }
+}

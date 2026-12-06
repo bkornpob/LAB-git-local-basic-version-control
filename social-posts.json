@@ -1,0 +1,25 @@
+{
+  "schema": "czone.social-draft-pack.v1",
+  "episode_id": "labX-basic-git",
+  "lab_num": "X",
+  "youtube_url": "https://www.youtube.com/watch?v=MvH667PR6nY",
+  "portal_lab_url": "",
+  "placeholders": [],
+  "draft_sha256": "f92a05824dca7e9d8079c84399fbede3333f5a8210fe28d5c0bd683ca84b4dc8",
+  "channels": {
+    "linkedin": "Before giving desktop AI tools computer access, build a local time-machine safety net.\n\nNew in the SILVER Lab series — GIT SAFETY NET: Basic Local Version Control with Git (SILVER Lab).\nA zero-experience, step-by-step walkthrough on local Git version control — so every local project has full reversibility and change control on a single branch.\n\nWhat you'll take away:\n• Initialize a local .git repository and understand what the hidden .git folder protects\n• Track and commit snapshots using git status -> git add -> git commit\n• Inspect and compare changes across versions using git diff and git log\n• Safely rewind and return to your latest branch with git checkout and git reflog\n\n▶ Watch: https://www.youtube.com/watch?v=MvH667PR6nY\n\n#SILVERLab #Git #VersionControl #AISafety #BeginnerFriendly #LocalFirst",
+    "facebook": "🐾 GIT SAFETY NET: Basic Local Version Control with Git (SILVER Lab) is live!\n\nBefore giving desktop AI tools computer access, build a local time-machine safety net.\nA zero-experience, step-by-step walkthrough on local Git version control — so every local project has full reversibility and change control on a single branch.\n\n▶ https://www.youtube.com/watch?v=MvH667PR6nY\n\n#SILVERLab #Git #VersionControl #AISafety #BeginnerFriendly #LocalFirst",
+    "substack": {
+      "title": "GIT SAFETY NET: Basic Local Version Control with Git",
+      "subtitle": "Before giving desktop AI tools computer access, build a local time-machine safety net.",
+      "body_markdown": "Before giving desktop AI tools computer access, build a local time-machine safety net.\n\nhttps://www.youtube.com/watch?v=MvH667PR6nY\n\nA zero-experience, step-by-step walkthrough on local Git version control — so every local project has full reversibility and change control on a single branch.\n\n**Key takeaways**\n\n- Initialize a local .git repository and understand what the hidden .git folder protects\n- Track and commit snapshots using git status -> git add -> git commit\n- Inspect and compare changes across versions using git diff and git log\n- Safely rewind and return to your latest branch with git checkout and git reflog\n\n**Chapters**\n\n- 00:00 Welcome & Story\n- 01:46 Lab Narrative\n- 02:34 Step 0: install git on terminal\n- 03:23 Step 1: git init local project\n- 04:20 Step 2: project change to v1\n- 04:38 Step 3: staging and commit v1\n- 05:43 Step 4: project changes to v2\n- 06:12 Step 5: view changes\n- 06:35 Step 6: staging and commit v2\n- 06:54 Step 7: compare commit versions\n- 07:15 Step 8: change version\n- 08:44 Summary & Self-Learning\n",
+      "note": "Auto-drafted via social-post-substack; review and click Continue -> Send in Substack."
+    },
+    "email": {
+      "subject": "New SILVER Lab: Basic Local Version Control with Git",
+      "preheader": "Before giving desktop AI tools computer access, build a local time-machine safety net. Watch the zero-experience walkthrough.",
+      "body_text": "Hi SEEKER,\n\nBefore giving desktop AI tools computer access, build a local time-machine safety net.\n\nA zero-experience, step-by-step walkthrough on local Git version control — so every local project has full reversibility and change control on a single branch.\n\nWatch: https://www.youtube.com/watch?v=MvH667PR6nY\n\nStay curious, stay safe.\n— dr.kb & SILVER\n",
+      "body_html": "<p>Hi SEEKER,</p><p><strong>Before giving desktop AI tools computer access, build a local time-machine safety net.</strong></p><p>A zero-experience, step-by-step walkthrough on local Git version control — so every local project has full reversibility and change control on a single branch.</p><p><a href=\"https://www.youtube.com/watch?v=MvH667PR6nY\">▶ Watch the video</a></p><p>Stay curious, stay safe.<br>— dr.kb &amp; SILVER</p>"
+    }
+  }
+}
