@@ -1,0 +1,532 @@
+id: labx-git
+title: "Lab X: Basic Local Version Control with Git"
+fps: 30
+width: 1920
+height: 1080
+model: "1.7B"
+
+# Placeholder until Stage 0 finalizes aspect ratio, avatar V2 rig, and BGM track
+# bgm:
+#   file: "audio/bgm/silver-lofi-study.mp3"
+#   volume: 0.12
+
+thumbnail:
+  eyebrow: "PRE-LAB // SAFE SETUP"
+  headline: "GIT SAFETY NET"
+  sub: "Local Version Control & Full Reversibility Before Desktop AI"
+  mood: "guard"
+  accent: "#10B981"
+
+voice_reference:
+  file: "drkb-raw.m4a"
+  start: 27.0
+  duration: 15.0
+  denoise: true
+  ref_text: "If your AI agent has a system prompt saying never do this, know that it's not a rule. It's a recommendation, and sometimes your agent forgets about the never do this."
+
+pronunciations:
+  "SILVER": "Silver"
+  "dr.kb": "Doctor K B"
+  "CLI": "C L I"
+  "macOS": "Mac O S"
+  "AI": "A I"
+  "FLAGs": "flags"
+  "git --version": "git dash dash version"
+  "xcode-select --install": "xcode dash select dash dash install"
+  "sudo apt update": "sudo apt update"
+  "sudo apt install -y git": "sudo apt install dash Y git"
+  "brew update": "brew update"
+  "brew install git": "brew install git"
+  "git config --global user.name": "git config dash dash global user dot name"
+  "git config --global user.email": "git config dash dash global user dot email"
+  "mkdir -p test-project": "make dir dash P test project"
+  "cd test-project": "C D test project"
+  "&&": "and then"
+  "ls -la": "L S dash L A"
+  "pwd": "P W D"
+  ".git": "dot git"
+  "git init": "git in-it"
+  "git status": "git status"
+  "git add .": "git add dot"
+  "git add": "git add"
+  "git commit -m 'v1'": "git commit dash M, vee one"
+  "git commit -m 'v2'": "git commit dash M, vee two"
+  "git commit": "git commit"
+  "git log": "git log"
+  "git diff": "git diff"
+  "git branch": "git branch"
+  "git checkout": "git checkout"
+  "git reflog": "git ref-log"
+  "testfile-1.txt": "test file one dot text"
+  "testfile-2.txt": "test file two dot text"
+  "commitID-v1": "commit I D for vee one"
+  "commitID-v2": "commit I D for vee two"
+  "commitID": "commit I D"
+  "commitIDs": "commit I Ds"
+  "v1": "vee one"
+  "v2": "vee two"
+  "cat": "cat"
+  ">>": "double greater-than"
+  ">": "greater-than"
+  "branchName": "branch name"
+
+beats:
+  # =========================================================================
+  # CHAPTER 1 — Welcome & The Story
+  # =========================================================================
+  - id: "01-intro-human"
+    chapter: "00:00 Welcome & Why Reversibility Matters"
+    title: "LAB X: BASIC LOCAL VERSION CONTROL WITH GIT"
+    visual: "story_card"
+    avatar: { mood: "happy", label: "SILVER // HI!" }
+    human_slice:
+      file: "drkb-intro.m4a"
+      start: 1.35
+      duration: 7.35
+      denoise: true
+    text: >-
+      Hi SEEKER, สวัสดีครับ — dr.kb here. Grab a bowl and let's dive into this rabbit-hole.
+    props:
+      eyebrow: "PRE-LAB // ABSOLUTE BEGINNER • 20-30 MIN"
+      quote: "“Local Version Control & Full Reversibility with Git.”"
+      footer: "Zero prior Git or coding experience required — pause anytime and type along."
+      badge: "STANDALONE HANDS-ON LAB"
+
+  - id: "02a-story-client-call"
+    chapter: "00:00 Welcome & Why Reversibility Matters"
+    title: "THE STORY: FROM COPY-PASTA TO DESKTOP AI"
+    visual: "story_card"
+    avatar: { mood: "default", label: "SILVER // STORY" }
+    text: >-
+      A client called about a local research project. They had been using webapp AI with manual copy-pasta style.
+      I recommended desktop apps. They didn't know about them, so we walked through the setup together.
+      Then the setup asked about computer use and permissions—and they asked enthusiastically how to set this up securely.
+    props:
+      eyebrow: "HOW THIS LAB WAS BORN"
+      quote: "“Do not step into computer-use permissions until you feel ready.”"
+      footer: "Webapp Copy-Paste  →  Desktop AI  →  Computer Use & Permissions"
+      badge: "REAL CLIENT WALKTHROUGH"
+
+  - id: "02b-story-reversibility"
+    chapter: "00:00 Welcome & Why Reversibility Matters"
+    title: "REVERSIBILITY IS THE KEY"
+    visual: "story_card"
+    avatar: { mood: "guard", label: "GUARD SILVER" }
+    text: >-
+      I repeated the risks, verified gaps in technical literacy, and walked through catastrophic events that can still happen even with good security practices.
+      Reversibility is the key. Today we build a simple, secure local project with git on a single branch—no advanced branching or GitHub remotes yet—just full local reversibility and change control.
+    props:
+      eyebrow: "CORE SECURITY PRINCIPLE"
+      quote: "“Catastrophic mistakes can still happen. Reversibility is the key.”"
+      footer: "Scope: Local single-branch git control (no branching or GitHub remote yet)"
+      badge: "REVERSIBILITY FIRST"
+
+  - id: "03-narrative-roadmap"
+    chapter: "00:00 Welcome & Why Reversibility Matters"
+    title: "WHAT WE WILL BUILD TOGETHER"
+    visual: "cards_grid"
+    avatar: { mood: "default", label: "SILVER" }
+    text: >-
+      Assuming a Linux or macOS terminal CLI, here is our plan.
+      First, we create a new project folder, create testfile-1.txt, and commit it as v1.
+      Next, we plant two verification FLAGs—a change in testfile-1.txt and a new testfile-2.txt—and commit v2.
+      Finally, you will revert between versions, compare them, and return safely to the latest version.
+    props:
+      subtitle: "LAB NARRATIVE — 3 PHASES"
+      cards:
+        - { title: "1. CREATE v1", body: "Initialize test-project, create testfile-1.txt, stage, and commit v1." }
+        - { title: "2. PLANT v2 FLAGS", body: "Modify testfile-1.txt, create testfile-2.txt, inspect diff, commit v2." }
+        - { title: "3. TIME-TRAVEL", body: "Compare v1 vs v2, checkout v1, inspect reflog, return safely to v2." }
+
+  # =========================================================================
+  # CHAPTER 2 — Step 0: Install Git & Identity Setup
+  # =========================================================================
+  - id: "04a-step0-install-git"
+    chapter: "Step 0: Install Git on Terminal"
+    title: "STEP 0: CHECK & INSTALL GIT"
+    visual: "terminal_live"
+    avatar: { mood: "default", label: "SILVER // STEP 0" }
+    text: >-
+      Step zero: open your terminal and run git --version.
+      If git is not installed, you will see an error or a macOS install prompt.
+      On Linux, run sudo apt update && sudo apt install -y git.
+      On macOS, run xcode-select --install, or with homebrew, brew update && brew install git. You can also ask AI if you hit any snag.
+    props:
+      header: "terminal — Step 0: Install Git"
+      badge: "PAUSE & RUN"
+      badgeTone: "cyan"
+      lines:
+        - { kind: "cmd", text: "git --version" }
+        - { kind: "out", text: "# Linux (Ubuntu/Debian):" }
+        - { kind: "cmd", text: "sudo apt update && sudo apt install -y git" }
+        - { kind: "out", text: "# macOS (built-in) or Homebrew:" }
+        - { kind: "cmd", text: "xcode-select --install" }
+        - { kind: "cmd", text: "brew update && brew install git" }
+
+  - id: "04b-step0-config"
+    chapter: "Step 0: Install Git on Terminal"
+    title: "STEP 0: CONFIRM & SET YOUR IDENTITY"
+    visual: "terminal_live"
+    avatar: { mood: "happy", label: "SILVER // STEP 0" }
+    text: >-
+      Run git --version again to confirm installation succeeded.
+      Then set your name and email once so git can stamp your commits.
+      Run git config --global user.name with your name in quotes, and git config --global user.email with your email in quotes. Pause here, run both, and we are ready for Step one.
+    props:
+      header: "terminal — Step 0: Confirm & Config"
+      badge: "ONE-TIME SETUP"
+      badgeTone: "safe"
+      lines:
+        - { kind: "cmd", text: "git --version" }
+        - { kind: "ok", text: "git version 2.x.x" }
+        - { kind: "cmd", text: "git config --global user.name \"Your Name\"" }
+        - { kind: "cmd", text: "git config --global user.email \"you@example.com\"" }
+
+  # =========================================================================
+  # CHAPTER 3 — Step 1: git init Local Project
+  # =========================================================================
+  - id: "05a-step1-mkdir-status"
+    chapter: "Step 1: Initialize Local Project (git init)"
+    title: "STEP 1: CREATE FOLDER & SEE THE ERROR"
+    visual: "terminal_live"
+    avatar: { mood: "default", label: "SILVER // STEP 1" }
+    text: >-
+      Step one: create your local project folder and enter it with mkdir -p test-project && cd test-project.
+      Run ls -la and note that it is a clean, empty folder.
+      Now run git status. Notice the error: fatal, not a git repository, because we have not turned git on here yet.
+    props:
+      header: "terminal — Step 1a: New Folder"
+      badge: "EXPECTED ERROR"
+      badgeTone: "warn"
+      lines:
+        - { kind: "cmd", text: "mkdir -p test-project && cd test-project" }
+        - { kind: "cmd", text: "ls -la" }
+        - { kind: "out", text: "total 0   .   .." }
+        - { kind: "cmd", text: "git status" }
+        - { kind: "warn", text: "fatal: not a git repository (or any of the parent directories): .git" }
+
+  - id: "05b-step1-git-init"
+    chapter: "Step 1: Initialize Local Project (git init)"
+    title: "STEP 1: RUN git init"
+    visual: "terminal_live"
+    avatar: { mood: "guard", label: "GUARD SILVER" }
+    text: >-
+      Now run git init to initialize this folder as the root of your git project.
+      Next, run git status again. The fatal error is gone—instead, note the message: No commits yet.
+      Your project is now officially under git tracking.
+    props:
+      header: "terminal — Step 1b: git init"
+      badge: "TRACKING ON"
+      badgeTone: "safe"
+      lines:
+        - { kind: "cmd", text: "git init" }
+        - { kind: "ok", text: "Initialized empty Git repository in .../test-project/.git/" }
+        - { kind: "cmd", text: "git status" }
+        - { kind: "out", text: "On branch main  |  No commits yet" }
+
+  - id: "05c-step1-dotgit-warning"
+    chapter: "Step 1: Initialize Local Project (git init)"
+    title: "STEP 1: PROTECT THE HIDDEN .git FOLDER"
+    visual: "terminal_live"
+    avatar: { mood: "alert", label: "ALERT // .git" }
+    text: >-
+      Run pwd && ls -la. Note your current path—that is your git-project root.
+      And look closely at the hidden .git folder. This folder stores every local git commit and version record we are about to make.
+      Remember this rule: lose the .git folder, and you lose all local version records.
+    props:
+      header: "terminal — Step 1c: Verify Root & .git"
+      badge: "PROTECT .git"
+      badgeTone: "danger"
+      lines:
+        - { kind: "cmd", text: "pwd && ls -la" }
+        - { kind: "out", text: "/path/to/test-project" }
+        - { kind: "warn", text: "drwxr-xr-x  .git   <-- ALL local version history lives here!" }
+
+  # =========================================================================
+  # CHAPTER 4 — Steps 2 & 3: Create, Stage & Commit v1
+  # =========================================================================
+  - id: "06-step2-create-v1"
+    chapter: "Steps 2-3: Create, Stage & Commit v1"
+    title: "STEP 2: CREATE testfile-1.txt"
+    visual: "terminal_live"
+    avatar: { mood: "default", label: "SILVER // STEP 2" }
+    text: >-
+      Step two: let's make our first project file.
+      Run echo "this is testfile-1 version1." > testfile-1.txt.
+      Then run cat testfile-1.txt and ls -la to verify that testfile-1.txt was created and contains your exact message.
+    props:
+      header: "terminal — Step 2: Project Change to v1"
+      badge: "PAUSE & VERIFY"
+      badgeTone: "cyan"
+      lines:
+        - { kind: "cmd", text: "echo \"this is testfile-1 version1.\" > testfile-1.txt" }
+        - { kind: "cmd", text: "cat testfile-1.txt" }
+        - { kind: "ok", text: "this is testfile-1 version1." }
+        - { kind: "cmd", text: "ls -la" }
+
+  - id: "07a-step3-status-and-add"
+    chapter: "Steps 2-3: Create, Stage & Commit v1"
+    title: "STEP 3: CHECK STATUS & STAGE testfile-1.txt"
+    visual: "terminal_live"
+    avatar: { mood: "default", label: "SILVER // STEP 3" }
+    text: >-
+      Step three: staging and committing v1.
+      Run git status to compare the current commit version against your working folder—you will see testfile-1.txt untracked.
+      Now run git add testfile-1.txt to add it to staging.
+      Run git status again and note the label: new file, ready to be committed.
+    props:
+      header: "terminal — Step 3a: Stage File"
+      badge: "STAGING AREA"
+      badgeTone: "cyan"
+      lines:
+        - { kind: "cmd", text: "git status" }
+        - { kind: "warn", text: "Untracked files:  testfile-1.txt" }
+        - { kind: "cmd", text: "git add testfile-1.txt" }
+        - { kind: "cmd", text: "git status" }
+        - { kind: "ok", text: "Changes to be committed:  new file: testfile-1.txt" }
+
+  - id: "07b-step3-commit-v1"
+    chapter: "Steps 2-3: Create, Stage & Commit v1"
+    title: "STEP 3: COMMIT v1 & CHECK git log"
+    visual: "terminal_live"
+    avatar: { mood: "happy", label: "SILVER // v1 SAVED" }
+    text: >-
+      Now run git commit -m 'v1'. This saves staging as a new local version and generates your very first commitID.
+      Run git log to view your commit history and note the long 40-character commitID.
+      Finally, run git status and notice your working tree is clean.
+    props:
+      header: "terminal — Step 3b: Commit v1 & Log"
+      badge: "VERSION v1 LOCKED"
+      badgeTone: "safe"
+      lines:
+        - { kind: "cmd", text: "git commit -m 'v1'" }
+        - { kind: "cmd", text: "git log" }
+        - { kind: "ok", text: "commit 5ac06cc3f27a28a5cd28b78cada3281644f8ecc3  (v1)" }
+        - { kind: "cmd", text: "git status" }
+        - { kind: "out", text: "nothing to commit, working tree clean" }
+
+  # =========================================================================
+  # CHAPTER 5 — Steps 4, 5 & 6: Changes, Diff & Commit v2
+  # =========================================================================
+  - id: "08-step4-changes-to-v2"
+    chapter: "Steps 4-6: Plant v2 Flags, Diff & Commit v2"
+    title: "STEP 4: PLANT TWO VERIFICATION FLAGS"
+    visual: "terminal_live"
+    avatar: { mood: "default", label: "SILVER // STEP 4" }
+    text: >-
+      Step four: let's plant our two v2 verification FLAGs.
+      First, create testfile-2.txt with echo "this is testfile-2 version1." > testfile-2.txt && cat testfile-2.txt.
+      Second, append to testfile-1.txt using double greater-than: echo "more text" >> testfile-1.txt && cat testfile-1.txt.
+      Run ls -la to confirm both files and .git are there.
+    props:
+      header: "terminal — Step 4: Project Changes to v2"
+      badge: "2 FLAGS PLANTED"
+      badgeTone: "cyan"
+      lines:
+        - { kind: "cmd", text: "echo \"this is testfile-2 version1.\" > testfile-2.txt && cat testfile-2.txt" }
+        - { kind: "cmd", text: "echo \"more text\" >> testfile-1.txt && cat testfile-1.txt" }
+        - { kind: "ok", text: "this is testfile-1 version1.  |  more text" }
+        - { kind: "cmd", text: "ls -la" }
+
+  - id: "09-step5-view-changes"
+    chapter: "Steps 4-6: Plant v2 Flags, Diff & Commit v2"
+    title: "STEP 5: VIEW CHANGES WITH status & diff"
+    visual: "split_compare"
+    avatar: { mood: "default", label: "SILVER // STEP 5" }
+    text: >-
+      Step five: run git status. Look closely at the two sections.
+      Under Changes not staged for commit, you see modified: testfile-1.txt.
+      Under Untracked files, you see the brand-new testfile-2.txt.
+      Now run git diff testfile-1.txt to compare exact line changes—you will see plus more text highlighted.
+    props:
+      leftTitle: "git status (2 SECTIONS)"
+      leftAccent: "cyan"
+      leftItems:
+        - "Changes not staged for commit:"
+        - "  modified: testfile-1.txt"
+        - "Untracked files:"
+        - "  testfile-2.txt"
+      rightTitle: "git diff testfile-1.txt"
+      rightAccent: "safe"
+      rightItems:
+        - "  this is testfile-1 version1."
+        - "+ more text"
+        - "Shows exact line-level edits on tracked files"
+
+  - id: "10-step6-commit-v2"
+    chapter: "Steps 4-6: Plant v2 Flags, Diff & Commit v2"
+    title: "STEP 6: STAGE ALL & COMMIT v2"
+    visual: "terminal_live"
+    avatar: { mood: "happy", label: "SILVER // v2 SAVED" }
+    text: >-
+      Step six: let's stage all changes and commit v2 in one line.
+      Run git add . && git commit -m 'v2'. The dot adds every modified and untracked file to staging, then commits them.
+      Run git log to verify you are now on a new commit version with a brand-new commitID for v2.
+    props:
+      header: "terminal — Step 6: Stage & Commit v2"
+      badge: "VERSION v2 LOCKED"
+      badgeTone: "safe"
+      lines:
+        - { kind: "cmd", text: "git add . && git commit -m 'v2'" }
+        - { kind: "cmd", text: "git log" }
+        - { kind: "ok", text: "commit <commitID-v2>  (HEAD -> main)  v2" }
+        - { kind: "out", text: "commit <commitID-v1>                  v1" }
+
+  # =========================================================================
+  # CHAPTER 6 — Steps 7 & 8: Compare Versions & Time-Travel
+  # =========================================================================
+  - id: "11-step7-compare-versions"
+    chapter: "Steps 7-8: Compare Versions & Time-Travel"
+    title: "STEP 7: COMPARE v1 vs v2"
+    visual: "terminal_live"
+    avatar: { mood: "wizard", label: "WIZARD SILVER" }
+    text: >-
+      Step seven: compare your two saved commits.
+      Run git log and note both commitIDs. You can shorten each commitID to its first 7 characters—for example, 5ac06cc.
+      Now run git diff commitID-v1 commitID-v2 and read the change report showing both testfile-1.txt and testfile-2.txt.
+    props:
+      header: "terminal — Step 7: Compare Commit Versions"
+      badge: "VERSION AUDIT"
+      badgeTone: "cyan"
+      lines:
+        - { kind: "cmd", text: "git log" }
+        - { kind: "out", text: "# Truncate each commitID to 7 chars (e.g., 5ac06cc)" }
+        - { kind: "cmd", text: "git diff [commitID-v1] [commitID-v2]" }
+        - { kind: "ok", text: "+ more text (testfile-1.txt)  &  new file (testfile-2.txt)" }
+
+  - id: "12a-step8-preflight-branch"
+    chapter: "Steps 7-8: Compare Versions & Time-Travel"
+    title: "STEP 8: CHECK CLEAN STATUS & BRANCH NAME"
+    visual: "terminal_live"
+    avatar: { mood: "guard", label: "GUARD SILVER" }
+    text: >-
+      Step eight: changing versions safely.
+      First, run git status to verify there are no uncommitted changes left. Always commit before switching versions so returning stays clean.
+      Next, run git branch and note your branch name—likely main or master. That branch name is your safe returning point if you ever get lost.
+    props:
+      header: "terminal — Step 8a: Pre-Flight Safety Check"
+      badge: "SAFETY ANCHOR"
+      badgeTone: "safe"
+      lines:
+        - { kind: "cmd", text: "git status" }
+        - { kind: "ok", text: "nothing to commit, working tree clean" }
+        - { kind: "cmd", text: "git branch" }
+        - { kind: "ok", text: "* main   (or * master — note this name!)" }
+
+  - id: "12b-step8-checkout-v1"
+    chapter: "Steps 7-8: Compare Versions & Time-Travel"
+    title: "STEP 8: TIME-TRAVEL BACK TO v1"
+    visual: "terminal_live"
+    avatar: { mood: "wizard", label: "TIME TRAVEL!" }
+    text: >-
+      Now run git checkout followed by your commitID-v1.
+      Then verify with ls -la && cat testfile-1.txt.
+      Look at your folder: testfile-2.txt is gone, and testfile-1.txt shows only its first line again. You just rewound your entire project back to v1.
+    props:
+      header: "terminal — Step 8b: Checkout v1"
+      badge: "NOW AT v1"
+      badgeTone: "cyan"
+      lines:
+        - { kind: "cmd", text: "git checkout [commitID-v1]" }
+        - { kind: "cmd", text: "ls -la && cat testfile-1.txt" }
+        - { kind: "ok", text: "Only .git and testfile-1.txt exist!" }
+        - { kind: "out", text: "this is testfile-1 version1." }
+
+  - id: "12c-step8-log-vs-reflog"
+    chapter: "Steps 7-8: Compare Versions & Time-Travel"
+    title: "STEP 8: DID WE LOSE v2? MEET git reflog"
+    visual: "terminal_live"
+    avatar: { mood: "alert", label: "WAIT — WHERE IS v2?" }
+    text: >-
+      Now run git log. Wait—you only see v1 in the commit log. Did we lose commitID-v2?
+      Don't panic! Run git reflog.
+      Reflog lists every recent version movement in the past. Look right there in the output—can you spot your commitID-v2? Nothing was deleted.
+    props:
+      header: "terminal — Step 8c: git log vs git reflog"
+      badge: "NOTHING IS LOST"
+      badgeTone: "warn"
+      lines:
+        - { kind: "cmd", text: "git log" }
+        - { kind: "warn", text: "Only shows v1! Where did commitID-v2 go?" }
+        - { kind: "cmd", text: "git reflog" }
+        - { kind: "ok", text: "Lists ALL recent movements — commitID-v2 is safe!" }
+
+  - id: "12d-step8-safe-return"
+    chapter: "Steps 7-8: Compare Versions & Time-Travel"
+    title: "STEP 8: SAFE RETURN TO LATEST VERSION"
+    visual: "terminal_live"
+    avatar: { mood: "happy", label: "SAFE RETURN!" }
+    text: >-
+      Time to come home. Run git checkout followed by your branchName—main or master—to reattach to your active branch, or git checkout commitID-v2 for that specific commit.
+      Verify your safe return with ls -la && git log && cat testfile-1.txt. Both files and your full history are right back where you left them.
+    props:
+      header: "terminal — Step 8d: Return to Present"
+      badge: "MISSION COMPLETE"
+      badgeTone: "safe"
+      lines:
+        - { kind: "cmd", text: "git checkout [branchName]" }
+        - { kind: "out", text: "# (or specific commit: git checkout [commitID-v2])" }
+        - { kind: "cmd", text: "ls -la && git log && cat testfile-1.txt" }
+        - { kind: "ok", text: "testfile-1.txt (2 lines) + testfile-2.txt + v1 & v2 logs!" }
+
+  # =========================================================================
+  # CHAPTER 7 — Summary Q&As & Outro
+  # =========================================================================
+  - id: "13a-summary-objectives"
+    chapter: "Summary & Self-Learning Questions"
+    title: "CHECK YOUR 4 LEARNING OBJECTIVES"
+    visual: "cards_grid"
+    avatar: { mood: "guard", label: "SILVER // RECAP" }
+    text: >-
+      Let's lock in our four objectives.
+      One: protect the hidden .git folder—deleting it erases local history.
+      Two: use git status, git add, and git commit to pack and save snapshots.
+      Three: audit changes with git diff and git log.
+      Four: switch versions safely with git checkout and git reflog, and return via your branch name.
+    props:
+      subtitle: "4 OBJECTIVES VERIFIED"
+      cards:
+        - { title: "1. PROTECT .git", body: "git init creates .git — lose it, lose your rollback history." }
+        - { title: "2. STATUS → ADD → COMMIT", body: "Untracked vs modified; stage first, then lock in a commitID." }
+        - { title: "3. DIFF & LOG", body: "Audit working edits or compare [commitID-v1] vs [commitID-v2]." }
+        - { title: "4. CHECKOUT & REFLOG", body: "Nothing is lost at v1; reflog finds v2; checkout branch returns." }
+
+  - id: "13b-self-learning"
+    chapter: "Summary & Self-Learning Questions"
+    title: "EXTRA SELF-LEARNING RABBIT-HOLES"
+    visual: "split_compare"
+    avatar: { mood: "wizard", label: "NEXT QUESTS" }
+    text: >-
+      Before you hand desktop AI tools access to real projects, explore these four questions on your own:
+      What happens if you commit while checked out on an older commitID?
+      How does a dot-gitignore file protect secrets from git add .?
+      How do you restore one uncommitted file? And why does remote GitHub backup still matter?
+    props:
+      leftTitle: "LOCAL SAFETY QUESTIONS"
+      leftAccent: "cyan"
+      leftItems:
+        - "Editing & committing in detached HEAD — what happens?"
+        - "Why is git add . risky with API keys? (Learn .gitignore)"
+      rightTitle: "RECOVERY & BACKUP"
+      rightAccent: "safe"
+      rightItems:
+        - "Which git command restores 1 uncommitted file an AI edited?"
+        - "Local .git vs Remote GitHub — what if your laptop fails?"
+
+  - id: "14-outro"
+    chapter: "Summary & Self-Learning Questions"
+    title: "UNTIL NEXT RABBIT-HOLE"
+    visual: "story_card"
+    avatar: { mood: "happy", label: "SILVER // BYE!" }
+    human_slice:
+      file: "drkb-outro.m4a"
+      start: 1.6
+      duration: 11.2
+      denoise: true
+    text: >-
+      SEEKER, stay curious, stay safe. Until next rabbit-hole, dr.kb out. ขอบคุณครับ
+    props:
+      eyebrow: "SILVER LAB // LOCAL REVERSIBILITY"
+      quote: "“SEEKER, stay curious, stay safe.”"
+      footer: "Until next rabbit-hole • dr.kb out • ขอบคุณครับ"
+      badge: "LAB X COMPLETE"

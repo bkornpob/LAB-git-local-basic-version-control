@@ -1,0 +1,207 @@
+1
+00:00:00,000 --> 00:00:07,325
+Hi SEEKER, สวัสดีครับ — dr.kb here. Grab a bowl and let's dive into this rabbit-hole.
+
+2
+00:00:08,033 --> 00:00:11,083
+First, the story behind this lab.
+
+3
+00:00:11,767 --> 00:00:25,617
+A client called. Local research project. Had been using webapp AI with manual copy-pasta style. I recommended using desktop apps. Client didn't know. Then we walked through together.
+
+4
+00:00:26,300 --> 00:00:35,430
+The setup then asked about computer use and permissions. Client asked enthusiastically about how to securely set this up.
+
+5
+00:00:36,133 --> 00:00:46,863
+This was the part that I warned this client, and every beginner, ... To not step in if you do not feel ready. Today, felt like my client was ready.
+
+6
+00:00:47,567 --> 00:01:07,307
+I repeated the risks, and safety practices. Verified gaps on the client's technical literacy. And slowly walked through a few potential catastrophic events — these may still happen even with good security practices. Reversibility is the key.
+
+7
+00:01:08,000 --> 00:01:14,810
+Verified acceptable risks, and training gaps. And here. Born to this lab.
+
+8
+00:01:15,500 --> 00:01:30,870
+Basic local version control setup with git. In this lab, we will walk through a simple, secure setup for a local project with version control functionalities from git. This will give any project full reversibility and change control if executed correctly.
+
+9
+00:01:31,567 --> 00:01:45,417
+Note that we will not dive into more advanced techniques such as branching, or github-remote connection. The purpose of this lab is only to introduce local control on a single-branch dynamic.
+
+10
+00:01:46,100 --> 00:01:48,750
+Next, the lab narrative.
+
+11
+00:01:49,433 --> 00:02:03,283
+Assume user with terminal CLI, Linux or macOS. We will create a new project folder, create a file testfile-1.txt, then commit to version v1.
+
+12
+00:02:03,967 --> 00:02:19,097
+Next, assuming that there are changes to a new version, we will plant the new version with two verification FLAGs: a change in testfile-1.txt and a newly created testfile-2.txt. Then, this version will be committed as version v2.
+
+13
+00:02:19,800 --> 00:02:27,650
+Last, you will learn how to revert to different versions, and compare them, then return to the most recent version.
+
+14
+00:02:28,367 --> 00:02:33,417
+Please like, share, and subscribe — and let the algorithm keep us in touch.
+
+15
+00:02:34,100 --> 00:02:37,870
+Step 0: install git on terminal.
+
+16
+00:02:38,567 --> 00:02:40,097
+Open terminal.
+
+17
+00:02:41,567 --> 00:03:08,777
+Git --version. If you don't have git installed on your system, you will get an error message (or an install prompt on macOS). Continue: ask AI how to install git on linux, macOS terminal cli and follow, or. (for Linux) sudo apt update && sudo apt install -y git. (for macOS) xcode-select --install. (also for macOS if using homebrew) brew update && brew install git.
+
+18
+00:03:09,467 --> 00:03:22,197
+Git --version. Confirm installation success. Run these with your info. Git config --global user.name "Your Name". Git config --global user.email "you@example.com".
+
+19
+00:03:22,900 --> 00:03:26,270
+Step 1: git init local project.
+
+20
+00:03:26,967 --> 00:03:56,737
+Mkdir -p test-project && cd test-project. Create local project folder, and get inside. Ls -la. Note a clean folder. Git status. Note error message "fatal: not a git repository (or any of the parent directories): .git". Git init. Initialize this location as your root of the git-project folder. Git status. Note the message "No commits yet".
+
+21
+00:03:57,433 --> 00:04:18,883
+Pwd && ls -la. Note the current path to this location, this is the git-project root. Also, note the .git folder — this keeps records of any local git commit (coming up in next steps) for version/commit control and tracking; lose this folder, and you will lose all local version records.
+
+22
+00:04:19,567 --> 00:04:22,857
+Step 2: project change to v1.
+
+23
+00:04:23,567 --> 00:04:37,417
+Echo "this is testfile-1 version1." > testfile-1.txt. Cat testfile-1.txt. Ls -la. Verify that testfile-1.txt was created with the message.
+
+24
+00:04:38,100 --> 00:04:42,350
+Step 3: staging and commit v1.
+
+25
+00:04:43,033 --> 00:05:04,963
+Git status. This command overviews file changes between the current commit version (without testfile-1.txt in step 1) vs the current working version (with testfile-1.txt). Git add testfile-1.txt. This command adds testfile-1.txt to staging. Git status. Note the label new file for files in staging.
+
+26
+00:05:05,667 --> 00:05:35,197
+Git commit -m 'v1'. This command commits the staging area to a new local version. Note also that this moves you to a new current commit version, with a new commitID. This will be our first time getting a commitID — continue with the next command. Git log. This command shows logs of local commit versions. Take note of the commitID looking something like this: 5ac06cc3.
+
+27
+00:05:35,900 --> 00:05:41,990
+Git status. Note the message of current project status.
+
+28
+00:05:42,700 --> 00:05:46,630
+Step 4: project changes to v2.
+
+29
+00:05:47,333 --> 00:06:11,023
+Echo "this is testfile-2 version1." > testfile-2.txt && cat testfile-2.txt. Create testfile-2.txt. Echo "more text" >> testfile-1.txt && cat testfile-1.txt. Modify testfile-1.txt. Ls -la. Note the current project contents with 2 files and the .git folder.
+
+30
+00:06:11,733 --> 00:06:15,023
+Step 5: view changes.
+
+31
+00:06:15,733 --> 00:06:34,783
+Git status. Note from the message. You should see I) in "Changes not staged for commit:" section -> modified: testfile-1.txt and ii) in "Untracked files:" section -> testfile-2.txt. Git diff testfile-1.txt. This command compares changes on the file.
+
+32
+00:06:35,467 --> 00:06:38,677
+Step 6: staging and commit v2.
+
+33
+00:06:39,367 --> 00:06:53,297
+Git add . && git commit -m 'v2'. This command adds ALL changes to staging, and commits to a new version. Git log. Verify that you are now at a new commit version, with a new commitID.
+
+34
+00:06:54,000 --> 00:06:58,170
+Step 7: compare commit versions.
+
+35
+00:06:58,867 --> 00:07:14,717
+Git log. Note both commitIDs. You may truncate to 7 characters, e.g., 5ac06cc3 -> 5ac06cc. Git diff commitID-v1 commitID-v2. Note the change report.
+
+36
+00:07:15,400 --> 00:07:18,530
+Step 8: change version.
+
+37
+00:07:19,233 --> 00:07:35,003
+Git status. Verify there are no uncommitted changes left in the current working version. If there are changes, commit this current working version before switching to a different version. This will help keep a clean process when returning to this current working version.
+
+38
+00:07:35,700 --> 00:07:49,230
+Git branch. Note your current branch name, likely master or main. This branch name will be our returning point in case we get lost. Git checkout commitID-v1. This command checks out a different version.
+
+39
+00:07:49,933 --> 00:08:13,783
+Ls -la && cat testfile-1.txt. Verify that you are now back in the v1 version; only testfile-1.txt is in the project folder, and the content inside reflects the first version of the file. Git log. Verify that you are on the v1 version, and you can only see one version in the commit log. Did you lose commitID-v2?
+
+40
+00:08:14,467 --> 00:08:43,357
+Git reflog. This command lists all recent version movements in the past. Can you find commitID-v2? Git checkout branchName. This command returns you to the most recent working version (recommended — puts you back on your active branch), or if you want a specific commitID: git checkout commitID-v2. Ls -la && git log && cat testfile-1.txt. Verify that you have a safe return.
+
+41
+00:08:44,067 --> 00:08:46,797
+Summary: check your understanding.
+
+42
+00:08:47,500 --> 00:08:52,390
+SUMMARY Use the questions below to verify each learning objective:
+
+43
+00:08:53,100 --> 00:09:19,590
+Objective 1 — Repository & .git folder: Question: What happens if you run git status before git init, and what happens if someone accidentally deletes the hidden .git folder? Takeaway: Git only tracks a folder after git init creates .git. That hidden .git folder holds your entire local version history — protect it, because deleting it erases your ability to roll back.
+
+44
+00:09:20,300 --> 00:09:42,790
+Objective 2 — Tracking & Committing (status → add → commit): Question: Why does Git separate git add (staging) from git commit (saving), and how does git status show the difference between a brand-new file and an edited file? Takeaway: git status is your radar (Untracked = brand new, modified = tracked file changed).
+
+45
+00:09:43,500 --> 00:09:54,390
+Staging (git add) lets you choose exactly what goes into a snapshot before git commit -m locks it in with a unique commitID.
+
+46
+00:09:55,100 --> 00:10:07,830
+Objective 3 — Inspecting & Comparing (diff & log): Question: How can you inspect exact line-by-line changes before committing, or compare two saved versions like v1 and v2 later?
+
+47
+00:10:08,533 --> 00:10:24,303
+Takeaway: git diff <file> shows unsaved edits in your working folder, while git log gives you the commitIDs needed to run git diff commitID-v1 commitID-v2 and audit what changed between any two snapshots.
+
+48
+00:10:25,000 --> 00:10:40,690
+Objective 4 — Safe Version Navigation (checkout & reflog): Question: When you checked out v1 and ran git log, v2 disappeared from the log — was it actually deleted? How do you safely return to the present? Takeaway: Nothing was lost.
+
+49
+00:10:41,400 --> 00:10:54,290
+git log only shows history up to your current position; git reflog reveals every recent commit movement, and git checkout branchName cleanly returns you to your latest working branch.
+
+50
+00:10:55,000 --> 00:11:17,330
+What happens if you edit and commit files while checked out on an older commitID (detached HEAD) instead of on your main branch? Why can running git add . blindly be risky in a real project (for example, if a folder contains private API keys, passwords, or huge temporary files), and how does a .gitignore file solve this?
+
+51
+00:11:18,033 --> 00:11:37,963
+If an AI desktop agent accidentally modifies or deletes a file before you commit, which Git command restores that single file back to the last commit? What is the difference between keeping a local Git repository on your laptop vs. pushing it to a remote service like GitHub — and what happens if your laptop hardware fails?
+
+52
+00:11:38,667 --> 00:11:49,842
+SEEKER, stay curious, stay safe. Until next rabbit-hole, dr.kb out. ขอบคุณครับ

@@ -1,0 +1,325 @@
+{
+  "status": "ok",
+  "episode_id": "labx-git",
+  "scenes_path": "/mnt/c/Users/KBhir/Work/SILVER Lab/labX-basic-git/scenes.verbatim.yaml",
+  "resolution": "1080x1920",
+  "beat_count": 52,
+  "error_count": 0,
+  "warning_count": 0,
+  "errors": [],
+  "warnings": [],
+  "beats": [
+    {
+      "id": "01-intro-human",
+      "kind": "human_slice",
+      "chars": 85,
+      "visual": "story_card"
+    },
+    {
+      "id": "02-bridge-story",
+      "kind": "tts",
+      "chars": 33,
+      "visual": "story_card"
+    },
+    {
+      "id": "02a-story",
+      "kind": "tts",
+      "chars": 182,
+      "visual": "image_showcase"
+    },
+    {
+      "id": "02b-story",
+      "kind": "tts",
+      "chars": 121,
+      "visual": "image_showcase"
+    },
+    {
+      "id": "02c-story",
+      "kind": "tts",
+      "chars": 147,
+      "visual": "image_showcase"
+    },
+    {
+      "id": "02d-story",
+      "kind": "tts",
+      "chars": 241,
+      "visual": "image_showcase"
+    },
+    {
+      "id": "02e-story",
+      "kind": "tts",
+      "chars": 73,
+      "visual": "image_showcase"
+    },
+    {
+      "id": "02f-story",
+      "kind": "tts",
+      "chars": 255,
+      "visual": "split_compare"
+    },
+    {
+      "id": "02g-story",
+      "kind": "tts",
+      "chars": 191,
+      "visual": "split_compare"
+    },
+    {
+      "id": "03-bridge-narrative",
+      "kind": "tts",
+      "chars": 24,
+      "visual": "story_card"
+    },
+    {
+      "id": "03a-narrative",
+      "kind": "tts",
+      "chars": 140,
+      "visual": "flow_diagram"
+    },
+    {
+      "id": "03b-narrative",
+      "kind": "tts",
+      "chars": 229,
+      "visual": "flow_diagram"
+    },
+    {
+      "id": "03c-narrative",
+      "kind": "tts",
+      "chars": 115,
+      "visual": "flow_diagram"
+    },
+    {
+      "id": "03z-promo-cta",
+      "kind": "tts",
+      "chars": 75,
+      "visual": "story_card"
+    },
+    {
+      "id": "04-bridge-step-0-install-git-on-termi",
+      "kind": "tts",
+      "chars": 32,
+      "visual": "story_card"
+    },
+    {
+      "id": "04a-step-0-install-git-on-termi",
+      "kind": "tts",
+      "chars": 14,
+      "visual": "terminal_live"
+    },
+    {
+      "id": "04b-step-0-install-git-on-termi",
+      "kind": "tts",
+      "chars": 366,
+      "visual": "terminal_live"
+    },
+    {
+      "id": "04c-step-0-install-git-on-termi",
+      "kind": "tts",
+      "chars": 163,
+      "visual": "terminal_live"
+    },
+    {
+      "id": "05-bridge-step-1-git-init-local-proje",
+      "kind": "tts",
+      "chars": 31,
+      "visual": "story_card"
+    },
+    {
+      "id": "05a-step-1-git-init-local-proje",
+      "kind": "tts",
+      "chars": 340,
+      "visual": "terminal_live"
+    },
+    {
+      "id": "05b-step-1-git-init-local-proje",
+      "kind": "tts",
+      "chars": 286,
+      "visual": "terminal_live"
+    },
+    {
+      "id": "06-bridge-step-2-project-change-to-v1",
+      "kind": "tts",
+      "chars": 29,
+      "visual": "story_card"
+    },
+    {
+      "id": "06-step-2-project-change-to-v1",
+      "kind": "tts",
+      "chars": 138,
+      "visual": "terminal_live"
+    },
+    {
+      "id": "07-bridge-step-3-staging-and-commit-v",
+      "kind": "tts",
+      "chars": 30,
+      "visual": "story_card"
+    },
+    {
+      "id": "07a-step-3-staging-and-commit-v",
+      "kind": "tts",
+      "chars": 298,
+      "visual": "terminal_live"
+    },
+    {
+      "id": "07b-step-3-staging-and-commit-v",
+      "kind": "tts",
+      "chars": 370,
+      "visual": "terminal_live"
+    },
+    {
+      "id": "07c-step-3-staging-and-commit-v",
+      "kind": "tts",
+      "chars": 55,
+      "visual": "terminal_live"
+    },
+    {
+      "id": "08-bridge-step-4-project-changes-to-v",
+      "kind": "tts",
+      "chars": 30,
+      "visual": "story_card"
+    },
+    {
+      "id": "08-step-4-project-changes-to-v",
+      "kind": "tts",
+      "chars": 255,
+      "visual": "terminal_live"
+    },
+    {
+      "id": "09-bridge-step-5-view-changes",
+      "kind": "tts",
+      "chars": 21,
+      "visual": "story_card"
+    },
+    {
+      "id": "09-step-5-view-changes",
+      "kind": "tts",
+      "chars": 249,
+      "visual": "terminal_live"
+    },
+    {
+      "id": "10-bridge-step-6-staging-and-commit-v",
+      "kind": "tts",
+      "chars": 30,
+      "visual": "story_card"
+    },
+    {
+      "id": "10-step-6-staging-and-commit-v",
+      "kind": "tts",
+      "chars": 183,
+      "visual": "terminal_live"
+    },
+    {
+      "id": "11-bridge-step-7-compare-commit-versi",
+      "kind": "tts",
+      "chars": 32,
+      "visual": "story_card"
+    },
+    {
+      "id": "11-step-7-compare-commit-versi",
+      "kind": "tts",
+      "chars": 148,
+      "visual": "terminal_live"
+    },
+    {
+      "id": "12-bridge-step-8-change-version",
+      "kind": "tts",
+      "chars": 23,
+      "visual": "story_card"
+    },
+    {
+      "id": "12a-step-8-change-version",
+      "kind": "tts",
+      "chars": 271,
+      "visual": "terminal_live"
+    },
+    {
+      "id": "12b-step-8-change-version",
+      "kind": "tts",
+      "chars": 202,
+      "visual": "terminal_live"
+    },
+    {
+      "id": "12c-step-8-change-version",
+      "kind": "tts",
+      "chars": 312,
+      "visual": "terminal_live"
+    },
+    {
+      "id": "12d-step-8-change-version",
+      "kind": "tts",
+      "chars": 375,
+      "visual": "terminal_live"
+    },
+    {
+      "id": "13-bridge-summary",
+      "kind": "tts",
+      "chars": 34,
+      "visual": "story_card"
+    },
+    {
+      "id": "13a-summary-obj",
+      "kind": "tts",
+      "chars": 66,
+      "visual": "cards_grid"
+    },
+    {
+      "id": "13b-summary-obj",
+      "kind": "tts",
+      "chars": 370,
+      "visual": "cards_grid"
+    },
+    {
+      "id": "13c1-summary-obj",
+      "kind": "tts",
+      "chars": 318,
+      "visual": "cards_grid"
+    },
+    {
+      "id": "13c2-summary-obj",
+      "kind": "tts",
+      "chars": 124,
+      "visual": "cards_grid"
+    },
+    {
+      "id": "13d1-summary-obj",
+      "kind": "tts",
+      "chars": 178,
+      "visual": "cards_grid"
+    },
+    {
+      "id": "13d2-summary-obj",
+      "kind": "tts",
+      "chars": 204,
+      "visual": "cards_grid"
+    },
+    {
+      "id": "13e1-summary-obj",
+      "kind": "tts",
+      "chars": 233,
+      "visual": "cards_grid"
+    },
+    {
+      "id": "13e2-summary-obj",
+      "kind": "tts",
+      "chars": 183,
+      "visual": "cards_grid"
+    },
+    {
+      "id": "14a-self-learning",
+      "kind": "tts",
+      "chars": 322,
+      "visual": "cards_grid"
+    },
+    {
+      "id": "14b-self-learning",
+      "kind": "tts",
+      "chars": 324,
+      "visual": "cards_grid"
+    },
+    {
+      "id": "15-outro-human",
+      "kind": "human_slice",
+      "chars": 78,
+      "visual": "story_card"
+    }
+  ]
+}

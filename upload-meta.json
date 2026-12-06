@@ -1,0 +1,115 @@
+{
+  "schema": "czone.yt-upload-meta.v1",
+  "episode_id": "labX-basic-git",
+  "episode_dir": "/mnt/c/Users/KBhir/Work/SILVER Lab/labX-basic-git",
+  "youtube": {
+    "title": "GIT SAFETY NET: Basic Local Version Control with Git (Zero-Experience Lab)",
+    "description": "GIT SAFETY NET: Basic Local Version Control with Git (SILVER Lab / dr.kb). Building reversibility and change control into local projects before handing tools or AI access to your computer.\n\nChapters:\n00:00 Welcome & Story\n01:46 Lab Narrative\n02:34 Step 0: install git on terminal\n03:23 Step 1: git init local project\n04:20 Step 2: project change to v1\n04:38 Step 3: staging and commit v1\n05:43 Step 4: project changes to v2\n06:12 Step 5: view changes\n06:35 Step 6: staging and commit v2\n06:54 Step 7: compare commit versions\n07:15 Step 8: change version\n08:44 Summary & Self-Learning\n",
+    "tags": [
+      "git",
+      "version control",
+      "beginner",
+      "ai safety",
+      "silver lab",
+      "dr.kb"
+    ],
+    "category_id": "27",
+    "privacy_status": "public",
+    "default_language": "en",
+    "made_for_kids": false
+  },
+  "artifacts": {
+    "video": {
+      "path": "/mnt/c/Users/KBhir/Work/SILVER Lab/SILVER Productions/studio/remotion/out/labx-git-silver-full.mp4",
+      "sha256": "e83a042e0e6fd08d89c280d029f38fae1fea8218e899acd026fc3b2359ea7d39",
+      "media": {
+        "duration_sec": 710.549,
+        "size_bytes": 353995526,
+        "width": 1080,
+        "height": 1920,
+        "fps": 30.0,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "audio_sample_rate": 48000,
+        "audio_channels": 2
+      }
+    },
+    "thumbnail": {
+      "path": "/mnt/c/Users/KBhir/Work/SILVER Lab/SILVER Productions/studio/remotion/out/labx-git-thumb.png",
+      "sha256": "b4b33e4f84ba83af115bd0dbdd20dec886c36ea684558d342a74cb26df64ab25",
+      "size_bytes": 651039
+    },
+    "captions_srt": {
+      "path": "/mnt/c/Users/KBhir/Work/SILVER Lab/labX-basic-git/labx-git-subtitles.srt",
+      "sha256": "e9c556cea0613d90d8fbf9443ce89e2c664863299d9bcfca4d0f1043c85aebef",
+      "cues": 52,
+      "language": "en"
+    },
+    "chapters": {
+      "path": "/mnt/c/Users/KBhir/Work/SILVER Lab/labX-basic-git/youtube-chapters.txt",
+      "sha256": "d85e4b44133eeb24768729dfa98c2b145ec0b09044a93e11d562e99af8fec305",
+      "items": [
+        {
+          "time": "00:00",
+          "seconds": 0,
+          "label": "Welcome & Story"
+        },
+        {
+          "time": "01:46",
+          "seconds": 106,
+          "label": "Lab Narrative"
+        },
+        {
+          "time": "02:34",
+          "seconds": 154,
+          "label": "Step 0: install git on terminal"
+        },
+        {
+          "time": "03:23",
+          "seconds": 203,
+          "label": "Step 1: git init local project"
+        },
+        {
+          "time": "04:20",
+          "seconds": 260,
+          "label": "Step 2: project change to v1"
+        },
+        {
+          "time": "04:38",
+          "seconds": 278,
+          "label": "Step 3: staging and commit v1"
+        },
+        {
+          "time": "05:43",
+          "seconds": 343,
+          "label": "Step 4: project changes to v2"
+        },
+        {
+          "time": "06:12",
+          "seconds": 372,
+          "label": "Step 5: view changes"
+        },
+        {
+          "time": "06:35",
+          "seconds": 395,
+          "label": "Step 6: staging and commit v2"
+        },
+        {
+          "time": "06:54",
+          "seconds": 414,
+          "label": "Step 7: compare commit versions"
+        },
+        {
+          "time": "07:15",
+          "seconds": 435,
+          "label": "Step 8: change version"
+        },
+        {
+          "time": "08:44",
+          "seconds": 524,
+          "label": "Summary & Self-Learning"
+        }
+      ]
+    }
+  }
+}

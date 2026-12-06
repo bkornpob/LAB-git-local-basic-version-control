@@ -1,0 +1,12 @@
+00:00 Welcome & Story
+01:46 Lab Narrative
+02:34 Step 0: install git on terminal
+03:23 Step 1: git init local project
+04:20 Step 2: project change to v1
+04:38 Step 3: staging and commit v1
+05:43 Step 4: project changes to v2
+06:12 Step 5: view changes
+06:35 Step 6: staging and commit v2
+06:54 Step 7: compare commit versions
+07:15 Step 8: change version
+08:44 Summary & Self-Learning
